@@ -90,8 +90,8 @@ post-paylas/
 ### 1. Repoyu Klonla
 
 ```bash
-git clone https://github.com/kullanici-adi/post-paylas.git
-cd post-paylas
+git clone https://github.com/furkan-culha/MERNPost.git
+cd MERNpost
 ```
 
 ### 2. Backend Kurulumu
